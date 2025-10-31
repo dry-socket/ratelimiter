@@ -4,7 +4,7 @@ VariantDir('bin/main', 'src/', duplicate=False)
 VariantDir('bin/test', 'test/', duplicate=False)
 
 # Environment Setup
-env = Environment(CCFLAGS=['-std=c++0x'])
+env = Environment(CCFLAGS=['-std=c++17'])
 env.Append(CPPPATH=['src/'])
 
 # If we're on linux, we need to specify pthread
